@@ -1,0 +1,7 @@
+{
+  "name": "CacauFlow",
+  "description": "Sistema de gestão de demandas para Cacau Foods.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>CacauFlow - Gestão de Demandas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+            colors: {
+              stone: { 50: '#FDFCFB', 100: '#F7F4F2', 200: '#E9E4E1', 300: '#D6CEC9', 400: '#B8AFA9', 500: '#8C8179', 600: '#5C544F' },
+              amber: { 400: '#FBBF24', 500: '#D97706', 600: '#B45309' },
+              cacau: { 900: '#1F0B04', 950: '#0F0502' }
+            },
+            boxShadow: { 'soft': '0 4px 30px rgba(31, 11, 4, 0.04)', 'card': '0 40px 80px -20px rgba(31, 11, 4, 0.12)', 'header': '0 1px 2px rgba(31, 11, 4, 0.05), 0 20px 40px -10px rgba(31, 11, 4, 0.15)' }
+          },
+        },
+      }
+    </script>
+    <style>
+      body { background-color: #F9F7F6; color: #1F0B04; -webkit-font-smoothing: antialiased; margin: 0; padding: 0; }
+      .glass-morphism { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(25px); border: 1px solid rgba(255, 255, 255, 0.6); }
+      .premium-card { background: #FFFFFF; border: 1px solid rgba(230, 218, 212, 0.3); border-radius: 2.75rem; transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+      @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+      .animate-fade-in { animation: fade-in 0.5s ease-out; }
+      .chocolate-gloss { background: linear-gradient(135deg, #1F0B04 0%, #3d1b0f 100%); }
+      
+      /* Custom Scrollbar */
+      .custom-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+      .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+      .custom-scrollbar::-webkit-scrollbar-thumb { background: #E9E4E1; border-radius: 10px; }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #D97706; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
